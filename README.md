@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Biblioteca 4 — Natal em espanhol
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/biblioteca4-natal-espanhol.mp4)
+
+Legendas e destaque flutuante da oferta em espanhol, mantendo o preço de R$2,99. Planos, cortes e áudio original preservados; áudio copiado sem recodificação. Textos impressos nos modelos mantidos. Resolução: 360 × 640, 25 fps. Duração: 51 segundos.
+
 ## Saladas — vídeo f4e1 em espanhol
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/saladas-f4e1-espanhol.mp4)
