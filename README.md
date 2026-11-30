@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Biblioteca 3 — Natal em espanhol
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/biblioteca3-natal-espanhol.mp4)
+
+Banner da oferta traduzido para espanhol, mantendo o preço de R$2,99. Planos, cortes, áudio e faixa de legendas em espanhol original preservados; áudio e legendas copiados sem recodificação. Textos impressos nos modelos mantidos. Resolução: 360 × 640, 25 fps. Duração: 52 segundos.
+
 ## Biblioteca 4 — Natal em espanhol
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/biblioteca4-natal-espanhol.mp4)
