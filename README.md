@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Hijo — concentração 4 em espanhol
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/hijo-concentracao4-espanhol.mp4)
+
+Legendas em espanhol com destaque escuro acompanhando as palavras e chamada final traduzida. Vídeo, cortes e áudio original preservados; áudio copiado sem recodificação. Textos dos materiais e da capa mantidos no original. Resolução: 480 × 854, 25 fps. Duração: 1 min 22 s.
+
 ## Biblioteca 3 — Natal em espanhol
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/biblioteca3-natal-espanhol.mp4)
