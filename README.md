@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Saladas e aderezos — nova voz e valores em dólares
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/saladas-aderezos-dolares-nova-voz.mp4)
+
+Áudio substituído pelo MP3 enviado, ajustado por trechos para manter a duração original sem alterar o tom da voz. Legendas dos valores atualizadas para 10, 1 e 100 dólares, conforme a narração. Referências a cinco dias e cinco estrelas mantidas. Resolução: 360 × 640, 25 fps. Duração: 1 min 56 s.
+
 ## Hijo — concentração 4 em espanhol
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/hijo-concentracao4-espanhol.mp4)
