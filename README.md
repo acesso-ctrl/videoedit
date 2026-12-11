@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Biblioteca 4 — Melodía del Amor em espanhol
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/biblioteca4-frequencias-espanhol.mp4)
+
+Legendas, faixa do nome e chamada final em espanhol. Cortes e áudio original preservados; áudio copiado sem recodificação. O fundo das legendas gravadas na imagem recebeu suavização. Resolução: 360 × 640, 25 fps. Duração: 73 segundos.
+
 ## Saladas e aderezos — nova voz e valores em dólares
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/saladas-aderezos-dolares-nova-voz.mp4)
