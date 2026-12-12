@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Futebol — fichas e sessões em francês (vídeo 2)
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/football-seances-francais-2.mp4)
+
+Legendas, títulos, oferta e chamada final em francês, com destaques em vermelho e verde e preço de 14,90 € preservado. Cortes, duração e áudio original mantidos; áudio copiado sem recodificação. As áreas do texto gravado receberam suavização no fundo. Textos impressos nos materiais e na interface do aplicativo permanecem no original. Resolução: 360 × 640, 25 fps. Duração: 41 segundos.
+
 ## Futebol — sessões de treino em francês
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/football-seances-francais.mp4)
