@@ -1,5 +1,11 @@
 # Vídeos com legendas traduzidas
 
+## Futebol — sessões de treino em francês
+
+[Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/football-seances-francais.mp4)
+
+Legendas, títulos e chamada final em francês, com destaques em verde e preço de 14,90 € preservado. Cortes, duração e áudio original mantidos; áudio copiado sem recodificação. As áreas do texto gravado receberam suavização no fundo. Textos impressos nos materiais e na interface do aplicativo permanecem no original. Resolução: 360 × 640, 25 fps. Duração: 40 segundos.
+
 ## Biblioteca 4 — Melodía del Amor em espanhol
 
 [Baixar o MP4 editado](https://raw.githubusercontent.com/acesso-ctrl/videoedit/main/biblioteca4-frequencias-espanhol.mp4)
